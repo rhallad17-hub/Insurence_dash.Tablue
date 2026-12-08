@@ -24,4 +24,4 @@ I chose Tableau because it lets me present insurance data in an interactive and 
 ### Business Impact
 The dashboard provides a clearer view of the insurance portfolio, customer segments, premium activity, claims, and payments. It helps users compare policy patterns, review claims in relation to premiums, and identify areas that may need further investigation. These insights can support more informed discussions about policy performance, customer groups, and payment operations.
 
-[Insurence_dashTabue](https://github.com/rhallad17-hub/Insurence_dash.Tablue/blob/main/Screenshot%202026-12-08%20203843.png)
+[Insurence_dashTabue Screenshot](https://github.com/rhallad17-hub/Insurence_dash.Tablue/blob/main/Screenshot%202026-12-08%20203843.png)
